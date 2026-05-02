@@ -1,0 +1,89 @@
+@model Aluno
+
+@{
+    ViewData["Title"] = "Excluir Aluno";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h1>Excluir Aluno</h1>
+            <hr />
+
+            <div class="alert alert-danger" role="alert">
+                <strong>Atenção!</strong> Você está prestes a excluir este aluno. Esta ação é irreversível.
+            </div>
+
+            <div class="card mb-3">
+                <div class="card-body">
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <h6 class="text-muted">ID</h6>
+                            <p>@Model.AlunoID</p>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <h6 class="text-muted">Nome</h6>
+                            <p>@Model.Nome</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="text-muted">Email</h6>
+                            <p>@Model.Email</p>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <h6 class="text-muted">Telefone</h6>
+                            <p>@Model.Telefone</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="text-muted">CEP</h6>
+                            <p>@Model.Cep</p>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-12">
+                            <h6 class="text-muted">Endereço</h6>
+                            <p>@Model.Endereco</p>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-12">
+                            <h6 class="text-muted">Complemento</h6>
+                            <p>@Model.Complemento</p>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-4">
+                            <h6 class="text-muted">Bairro</h6>
+                            <p>@Model.Bairro</p>
+                        </div>
+                        <div class="col-md-5">
+                            <h6 class="text-muted">Município</h6>
+                            <p>@Model.Municipio</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h6 class="text-muted">UF</h6>
+                            <p>@Model.Uf</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h5>Deseja realmente excluir este aluno?</h5>
+
+            <form asp-action="Delete" method="post" class="d-inline">
+                <input type="hidden" name="id" value="@Model.AlunoID" />
+                <button type="submit" class="btn btn-danger">Excluir</button>
+                <a asp-action="Details" asp-route-id="@Model.AlunoID" class="btn btn-info">Detalhes</a>
+                <a asp-action="Index" class="btn btn-secondary">Voltar para lista</a>
+            </form>
+        </div>
+    </div>
+</div>
