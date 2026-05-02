@@ -1,9 +1,18 @@
 @{
-    ViewData["Title"] = "Início";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Academico</h1>
-    <p>Sistema acadêmico para cadastro de alunos usando ASP.NET Core MVC.</p>
-    <a asp-controller="Aluno" asp-action="Index" class="btn btn-primary">Acessar cadastro de alunos</a>
-</div>
+<section class="page-header">
+    <div>
+        <h1>Academico</h1>
+        <p>Sistema academico para cadastro de alunos com ASP.NET Core MVC.</p>
+    </div>
+    <a asp-controller="Aluno" asp-action="Index" class="btn btn-light">Acessar alunos</a>
+</section>
+
+<section class="content-panel">
+    <h2 class="h4 mb-3">CRUD de Alunos</h2>
+    <p class="mb-0">
+        Projeto da AVD1 com Model, View, Controller, Repository Pattern e armazenamento em memoria.
+    </p>
+</section>
